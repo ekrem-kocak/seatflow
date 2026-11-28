@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Seatflow.Api/Seatflow.Api.csproj"/>
+  </Folder>
+  <Folder Name="/src/Modules/"/>
+  <Folder Name="/src/Modules/Catalog/">
+    <Project Path="src/Modules/Catalog/Seatflow.Modules.Catalog/Seatflow.Modules.Catalog.csproj"/>
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Seatflow.Modules.Catalog.Tests/Seatflow.Modules.Catalog.Tests.csproj"/>
+  </Folder>
+</Solution>
