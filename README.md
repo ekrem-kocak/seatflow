@@ -20,13 +20,13 @@ The other sees a clear conflict message. Tests prove it.
 
 ## Roadmap
 
-| Version | Focus |
-|---|---|
-| v0.1 | End-to-end booking: events, shows, seat selection, no double booking |
-| v0.2 | Clean Architecture, query performance, Redis cache |
-| v0.3 | Concurrency, idempotency, live seat map with SignalR |
-| v0.4 | Event search with Elasticsearch, messaging with RabbitMQ |
-| v0.5 | Resilience, observability, quality gates |
+| Version | Focus                                                                |
+| ------- | -------------------------------------------------------------------- |
+| v0.1    | End-to-end booking: events, shows, seat selection, no double booking |
+| v0.2    | Clean Architecture, query performance, Redis cache                   |
+| v0.3    | Concurrency, idempotency, live seat map with SignalR                 |
+| v0.4    | Event search with Elasticsearch, messaging with RabbitMQ             |
+| v0.5    | Resilience, observability, quality gates                             |
 
 ## Getting started
 
