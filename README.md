@@ -28,9 +28,31 @@ The other sees a clear conflict message. Tests prove it.
 | v0.4    | Event search with Elasticsearch, messaging with RabbitMQ             |
 | v0.5    | Resilience, observability, quality gates                             |
 
+## Repository layout
+
+One repository for both sides. The Angular apps live in an Nx workspace at the root, the API lives in `server/`.
+
+```
+apps/web        Customer app (Angular)
+apps/admin      Admin app (Angular)
+apps/*-e2e      Playwright end-to-end tests
+libs/           Shared Angular libraries (coming next)
+server/         ASP.NET Core API, .NET 10 (coming next)
+```
+
 ## Getting started
 
-Setup steps will be added with the first runnable version.
+Requirements: Node.js 24 and pnpm 10.
+
+```bash
+pnpm install
+pnpm start:web      # customer app on http://localhost:4200
+pnpm start:admin    # admin app
+pnpm test           # unit tests (Vitest)
+pnpm lint
+```
+
+Backend setup will be added with the API.
 
 ## License
 
