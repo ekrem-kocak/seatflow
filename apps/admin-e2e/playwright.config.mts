@@ -5,7 +5,7 @@ import { getReadyUrl, workspaceRoot } from '@nx/devkit';
 const isCI = !!process.env['CI'];
 // For CI, you may want to set BASE_URL to the deployed application.
 // getReadyUrl moves the address to the port the dev server task reported.
-const baseURL = process.env['BASE_URL'] || getReadyUrl('http://localhost:4200');
+const baseURL = process.env['BASE_URL'] || getReadyUrl('http://localhost:4300');
 
 /**
  * Read environment variables from file.
@@ -35,7 +35,7 @@ export default defineConfig({
     command: isCI
       ? 'pnpm exec nx run admin:serve-static'
       : 'pnpm exec nx run admin:serve',
-    url: getReadyUrl('http://localhost:4200'),
+    url: getReadyUrl('http://localhost:4300'),
     reuseExistingServer: true,
     cwd: workspaceRoot,
   },

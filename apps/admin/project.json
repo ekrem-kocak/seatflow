@@ -59,6 +59,9 @@
         "development": {
           "buildTarget": "admin:build:development"
         }
+      },
+      "options": {
+        "port": 4300
       }
     },
     "test": {
@@ -76,7 +79,7 @@
       "executor": "@nx/web:file-server",
       "options": {
         "buildTarget": "admin:build",
-        "port": 4200,
+        "port": 4300,
         "staticFilePath": "dist/apps/admin/browser",
         "spa": true
       }

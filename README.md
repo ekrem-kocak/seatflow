@@ -47,7 +47,7 @@ Requirements: Node.js 24 and pnpm 10.
 ```bash
 pnpm install
 pnpm start:web      # customer app on http://localhost:4200
-pnpm start:admin    # admin app
+pnpm start:admin    # admin app on http://localhost:4300
 pnpm test           # unit tests (Vitest)
 pnpm lint
 ```
