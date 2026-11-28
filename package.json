@@ -2,7 +2,17 @@
   "name": "@seatflow/source",
   "version": "0.0.0",
   "license": "MIT",
-  "scripts": {},
+  "scripts": {
+    "start:web": "nx serve web",
+    "start:admin": "nx serve admin",
+    "build": "nx run-many -t build",
+    "test": "nx run-many -t test",
+    "lint": "nx run-many -t lint",
+    "e2e": "nx run-many -t e2e",
+    "format": "nx format:write --all",
+    "format:check": "nx format:check --all",
+    "affected": "nx affected -t lint test build"
+  },
   "private": true,
   "dependencies": {
     "@angular/common": "~22.2.0",
