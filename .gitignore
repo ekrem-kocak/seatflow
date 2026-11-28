@@ -10,6 +10,12 @@ Thumbs.db
 .vscode/*
 !.vscode/extensions.json
 !.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# Claude Code (local only)
+.claude/worktrees/
+.claude/settings.local.json
 
 # .NET
 bin/
@@ -28,6 +34,7 @@ coverage/
 .angular/
 .nx/cache/
 .nx/workspace-data/
+.nx/migrate-runs/
 test-results/
 playwright-report/
 
@@ -40,3 +47,6 @@ appsettings.*.local.json
 # Logs
 logs/
 *.log
+
+
+__screenshots__/
