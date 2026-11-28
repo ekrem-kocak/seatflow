@@ -11,7 +11,8 @@
     "e2e": "nx run-many -t e2e",
     "format": "nx format:write --all",
     "format:check": "nx format:check --all",
-    "affected": "nx affected -t lint test build"
+    "affected": "nx affected -t lint test build",
+    "prepare": "husky"
   },
   "private": true,
   "dependencies": {
@@ -30,6 +31,8 @@
     "@angular/cli": "~22.2.0",
     "@angular/compiler-cli": "~22.2.0",
     "@angular/language-service": "~22.2.0",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
     "@eslint/js": "^10.0.0",
     "@nx/angular": "24.1.0",
     "@nx/devkit": "24.1.0",
@@ -48,7 +51,9 @@
     "eslint": "^10.0.0",
     "eslint-config-prettier": "^10.0.0",
     "eslint-plugin-playwright": "^1.6.2",
+    "husky": "9.1.7",
     "jsdom": "^27.1.0",
+    "lint-staged": "17.6.3",
     "nx": "24.1.0",
     "prettier": "~3.6.2",
     "tslib": "^2.3.0",
